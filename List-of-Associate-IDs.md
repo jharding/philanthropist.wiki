@@ -4,3 +4,4 @@
 * [MGoBlog](http://mgoblog.com/): mgoblog-20
 * [Philanthropist](https://github.com/jharding/philanthropist): philanthropistext-20
 * [Teller Elementary School (Denver, CO)](http://teller.dpsk12.org/): telleeleme-20
+* [Associated Students of Harvey Mudd College (Claremont, CA)](https://www.hmc.edu/student-life/about-ashmc/): a0c729-20
